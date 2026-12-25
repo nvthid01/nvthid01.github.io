@@ -174,4 +174,4 @@ For active testing, always specify the allowed endpoint, permitted operations, a
 - [BurpMCP-Ultra](https://github.com/Cy-S3c/BurpMCP-Ultra)
 - [mcp-remote](https://github.com/punkpeye/mcp-remote)
 - [Codex MCP documentation](https://developers.openai.com/codex/mcp)
-- [MCP Server for Codex on Windows](https://github.com/nvth/mcp-server-codex-for-windows)
+- [MCP Server for Codex on Windows](https://github.com/nvthid01/mcp-server-codex-for-windows)

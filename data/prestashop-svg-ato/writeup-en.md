@@ -8,7 +8,7 @@
 - Impact: Privilege escalation and administrator account takeover
 - Entry point: Back Office FileManager SVG upload
 - Final proof: SuperAdmin email/password changed and fresh login succeeded
-- Reporter: Nguyễn Vương Tuấn Hiệp - nvth
+- Reporter: Nguyễn Vương Tuấn Hiệp - nvthid01
 
 ---
 

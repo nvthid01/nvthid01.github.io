@@ -2,7 +2,7 @@
 
 Hướng dẫn cài thủ công bằng tiếng Việt, không qua CC-switch. Dành cho người đã dùng Burp hoặc mới bắt đầu kết nối Burp với Codex.
 
-Tham khảo cách trình bày từng bước của [mcp-server-codex-for-windows](https://github.com/nvth/mcp-server-codex-for-windows). Repository đó hướng dẫn MCP Server của PortSwigger với Java proxy và Caddy; tài liệu này dùng **BurpMCP-Ultra và mcp-remote**.
+Tham khảo cách trình bày từng bước của [mcp-server-codex-for-windows](https://github.com/nvthid01/mcp-server-codex-for-windows). Repository đó hướng dẫn MCP Server của PortSwigger với Java proxy và Caddy; tài liệu này dùng **BurpMCP-Ultra và mcp-remote**.
 
 ## 1. Chuẩn bị
 
@@ -189,7 +189,7 @@ Khi cần kiểm thử chủ động, ghi rõ endpoint, thao tác cho phép và 
 
 ## Tài liệu tham khảo
 
-- [Bài hướng dẫn Windows của nvth](https://github.com/nvth/mcp-server-codex-for-windows)
+- [Bài hướng dẫn Windows của nvthid01](https://github.com/nvthid01/mcp-server-codex-for-windows)
 - [BurpMCP-Ultra](https://github.com/Cy-S3c/BurpMCP-Ultra)
 - [mcp-remote](https://github.com/punkpeye/mcp-remote)
 - [Codex MCP](https://developers.openai.com/codex/mcp)

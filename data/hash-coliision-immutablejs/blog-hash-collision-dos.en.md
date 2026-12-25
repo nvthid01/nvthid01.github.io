@@ -544,7 +544,7 @@ user input
 
 ## Contributors
 
-Nguyen Vuong Tuan Hiep (nvth) - Researcher
+Nguyen Vuong Tuan Hiep (nvthid01) - Researcher
 
 GF - Space Creator
 
